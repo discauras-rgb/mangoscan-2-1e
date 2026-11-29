@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7ef;
+    color: #263d2b;
+}
+
+/* HEADER */
+
+header {
+    background: #245c3a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    color: #dcebdc;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #657568;
+    line-height: 1.6;
+}
+
+/* DETECTION AREA */
+
+.detection {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.detection h3 {
+    margin-bottom: 22px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    background: #34794b;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #245c3a;
+}
+
+#preview {
+    margin: 25px auto;
+    min-height: 180px;
+    border: 2px dashed #b8cdb9;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #879487;
+    padding: 15px;
+}
+
+#preview img {
+    max-width: 100%;
+    max-height: 350px;
+    border-radius: 10px;
+}
+
+#camera {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+#captureBtn {
+    margin-top: 15px;
+}
+
+/* RESULT */
+
+#result {
+    background: #edf5eb;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+#result h3 {
+    margin-bottom: 10px;
+}
+
+#result p {
+    color: #657568;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #788779;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .intro h2 {
+        font-size: 22px;
+    }
+
+    .detection {
+        padding: 20px;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+}

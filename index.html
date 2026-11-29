@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangoScan AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🥭 MangoScan AI</h1>
+        <p>AI-Based Mango Leaf Detection</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Deteksi Kesehatan Daun Mangga</h2>
+            <p>
+                Identifikasi kondisi daun mangga menggunakan
+                teknologi Artificial Intelligence.
+            </p>
+        </section>
+
+        <section class="detection">
+            <h3>Pilih Metode Deteksi</h3>
+
+            <div class="buttons">
+                <button id="uploadBtn">
+                    Upload Foto
+                </button>
+
+                <button id="cameraBtn">
+                    Live Camera
+                </button>
+            </div>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+                hidden
+            >
+
+            <div id="preview">
+                <p>Foto daun mangga akan muncul di sini.</p>
+            </div>
+
+            <video id="camera" autoplay playsinline hidden></video>
+
+            <button id="captureBtn" hidden>
+                Ambil Gambar
+            </button>
+
+            <div id="result">
+                <h3>Hasil Prediksi</h3>
+                <p>Hasil deteksi AI akan muncul di sini.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MangoScan AI | Plant Health Detection</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
